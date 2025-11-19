@@ -1,0 +1,18 @@
+.form__location,
+.form__budgetRange,
+.form__roomType,
+.form__occupancy {
+  display: flex;
+  flex-direction: column;
+  label {
+    font-size: 20px;
+    font-weight: 500;
+    letter-spacing: 1px;
+  }
+  select {
+    border: 1px solid black;
+    height: 40px;
+    border-radius: 10px;
+    padding-left: 10px;
+  }
+}
